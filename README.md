@@ -13,6 +13,14 @@
   <a href="#work-with-lk">Contact</a>
 </p>
 
+## About this showcase
+
+I designed and operated NEXUS at L&K Agency. This repository documents the
+workflow, decision gates, and a dated evaluation sample. The production engine
+and private data are not included.
+
+— Ikjun Jang
+
 ## The question
 
 Scouting platforms rate players. An agent gets paid for a different answer:
@@ -23,7 +31,7 @@ NEXUS answers it in both directions. One agent runs it with a team of AI analyst
 
 | Engine | Input | Output |
 |---|---|---|
-| **Demand Match** | A club brief: position, budget band, deadline | Ten verified players, each with the reason it fits and the first line of the pitch |
+| **Demand Match** | A club brief: position, budget band, deadline | A shortlist of candidates that clear the gates, with fit rationale and a proposed opening line |
 | **Reverse Match** | A player profile | Ranked destination clubs, tiered into contact now, follow up, monitor |
 
 It is built for the long tail (Balkan and Eastern European top flights, the Gulf, K League, USL), where free agents move on modest wages and no clean database exists. That is why NEXUS reasons like an agent instead of querying like a database.
@@ -46,7 +54,7 @@ The questions behind each gate are public. The thresholds, weights, playbooks an
 
 Twelve unattached free agents, destinations locked on 16 August 2026 and never edited. On 5 October we tightened our own scoring rule: a point for a "comparable market" became a point only for the same country, one division away. The score fell from 37% to 23%. Both numbers stay public, because a ledger that flatters itself is just marketing.
 
-Ten cases is a calibration sample, not a track record. It becomes a claim at twenty.
+Ten resolved cases are useful for finding failure patterns, not for estimating production accuracy. More cases alone do not establish predictive validity.
 
 ## Rules written by misses
 
