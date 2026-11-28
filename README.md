@@ -15,26 +15,20 @@
 
 ## About this showcase
 
-I designed and operated NEXUS at L&K Agency. This repository documents the
-workflow, decision gates, and a dated evaluation sample. The production engine
-and private data are not included.
+I designed and operated NEXUS at L&K Agency to turn fragmented transfer-market evidence into practical recruitment decisions. This case study shows how AI supports the research, how I review recommendations before outreach, and what a dated evaluation revealed. The production engine and private data are not included.
 
 — Ikjun Jang
 
 ## The question
 
-Scouting platforms rate players. An agent gets paid for a different answer:
-
-> **Which club, right now, will actually sign this player, and why?**
-
-NEXUS answers it in both directions. One agent runs it with a team of AI analysts, and every prediction is locked before the outcome and scored in public.
+Scouting tells you how a player performs. A transfer decision also depends on who can move, when, and on what terms. NEXUS supports two distinct decisions:
 
 | Engine | Input | Output |
 |---|---|---|
-| **Demand Match** | A club brief: position, budget band, deadline | A shortlist of candidates that clear the gates, with fit rationale and a proposed opening line |
+| **Demand Match** | A club brief: position, budget band, deadline | A sourced shortlist of players who fit the role and have a credible path to move within the window and budget |
 | **Reverse Match** | A player profile | Ranked destination clubs, tiered into contact now, follow up, monitor |
 
-It is built for the long tail (Balkan and Eastern European top flights, the Gulf, K League, USL), where free agents move on modest wages and no clean database exists. That is why NEXUS reasons like an agent instead of querying like a database.
+The workflow is designed for markets such as Eastern Europe, the Gulf, K League and USL, where relevant evidence is often scattered across league rules, squad data and local reporting.
 
 ## How a brief moves
 
@@ -43,7 +37,7 @@ It is built for the long tail (Balkan and Eastern European top flights, the Gulf
   <img src="assets/pipeline-light.png" alt="Club brief, agent research, five gates, Transfermarkt check, human sign off, shortlist" width="100%">
 </picture>
 
-The questions behind each gate are public. The thresholds, weights, playbooks and source pipeline are not.
+Demand Match screens for league and club fit, contract and option status, registration timing, and first-year cost before ranking players on sporting fit. A listed contract expiry is not proof of a free transfer, and market value is not an asking price. Material gaps are flagged for verification rather than counted as a pass. The gate questions are public; thresholds and ranking weights remain private.
 
 ## The ledger
 
@@ -52,9 +46,9 @@ The questions behind each gate are public. The thresholds, weights, playbooks an
   <img src="assets/ledger-light.png" alt="Prediction ledger: 23 percent, 7 of 30 points across 10 resolved cases" width="100%">
 </picture>
 
-Twelve unattached free agents, destinations locked on 16 August 2026 and never edited. On 5 October we tightened our own scoring rule: a point for a "comparable market" became a point only for the same country, one division away. The score fell from 37% to 23%. Both numbers stay public, because a ledger that flatters itself is just marketing.
+**Reverse Match evaluation: 7 of 30 possible points (23%) across 10 resolved cases.** This is a rubric score, not an exact-club hit rate or a measure of Demand Match performance.
 
-Ten resolved cases are useful for finding failure patterns, not for estimating production accuracy. More cases alone do not establish predictive validity.
+Predictions for 12 unattached players were locked on 16 August 2026. On 5 October, we narrowed the one-point rule from a comparable market to the same country, one division away. The score changed from **11/30 (37%) to 7/30 (23%)** without editing the original predictions. This small sample is useful for spotting failure patterns, not for estimating production accuracy. [See the case-by-case ledger and scoring rules](https://gunnerista.github.io/NEXUS/#ledger).
 
 ## Rules written by misses
 
